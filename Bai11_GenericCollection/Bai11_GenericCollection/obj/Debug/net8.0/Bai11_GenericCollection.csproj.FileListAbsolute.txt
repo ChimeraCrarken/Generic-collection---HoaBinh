@@ -1,0 +1,14 @@
+D:\Visual_Studio\project\225LTC#01\Bai11_GenericCollection\Bai11_GenericCollection\bin\Debug\net8.0\Bai11_GenericCollection.exe
+D:\Visual_Studio\project\225LTC#01\Bai11_GenericCollection\Bai11_GenericCollection\bin\Debug\net8.0\Bai11_GenericCollection.deps.json
+D:\Visual_Studio\project\225LTC#01\Bai11_GenericCollection\Bai11_GenericCollection\bin\Debug\net8.0\Bai11_GenericCollection.runtimeconfig.json
+D:\Visual_Studio\project\225LTC#01\Bai11_GenericCollection\Bai11_GenericCollection\bin\Debug\net8.0\Bai11_GenericCollection.dll
+D:\Visual_Studio\project\225LTC#01\Bai11_GenericCollection\Bai11_GenericCollection\bin\Debug\net8.0\Bai11_GenericCollection.pdb
+D:\Visual_Studio\project\225LTC#01\Bai11_GenericCollection\Bai11_GenericCollection\obj\Debug\net8.0\Bai11_GenericCollection.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual_Studio\project\225LTC#01\Bai11_GenericCollection\Bai11_GenericCollection\obj\Debug\net8.0\Bai11_GenericCollection.AssemblyInfoInputs.cache
+D:\Visual_Studio\project\225LTC#01\Bai11_GenericCollection\Bai11_GenericCollection\obj\Debug\net8.0\Bai11_GenericCollection.AssemblyInfo.cs
+D:\Visual_Studio\project\225LTC#01\Bai11_GenericCollection\Bai11_GenericCollection\obj\Debug\net8.0\Bai11_GenericCollection.csproj.CoreCompileInputs.cache
+D:\Visual_Studio\project\225LTC#01\Bai11_GenericCollection\Bai11_GenericCollection\obj\Debug\net8.0\Bai11_GenericCollection.dll
+D:\Visual_Studio\project\225LTC#01\Bai11_GenericCollection\Bai11_GenericCollection\obj\Debug\net8.0\refint\Bai11_GenericCollection.dll
+D:\Visual_Studio\project\225LTC#01\Bai11_GenericCollection\Bai11_GenericCollection\obj\Debug\net8.0\Bai11_GenericCollection.pdb
+D:\Visual_Studio\project\225LTC#01\Bai11_GenericCollection\Bai11_GenericCollection\obj\Debug\net8.0\Bai11_GenericCollection.genruntimeconfig.cache
+D:\Visual_Studio\project\225LTC#01\Bai11_GenericCollection\Bai11_GenericCollection\obj\Debug\net8.0\ref\Bai11_GenericCollection.dll
